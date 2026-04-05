@@ -1,0 +1,84 @@
+
+:root {
+    --saiket-primary: #00A3E0; 
+    --saiket-dark: #1F2937;
+    --white: #ffffff;
+    --gray-light: #f9fafb;
+    --success: #10B981;
+}
+
+body {
+    background: linear-gradient(135deg, #f3f4f6 0%, #e5e7eb 100%);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.calculator-card {
+    background: var(--white);
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    border-top: 5px solid var(--saiket-primary);
+}
+
+.company-name { font-weight: 800; color: var(--saiket-primary); font-size: 0.8rem; text-transform: uppercase; margin-bottom: 0.5rem; }
+h1 { font-size: 1.5rem; color: var(--saiket-dark); margin: 0; }
+p { font-size: 0.85rem; color: #6b7280; margin-top: 5px; }
+
+.form-container { margin-top: 2rem; }
+.input-field { margin-bottom: 1.2rem; }
+label { display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 0.5rem; color: var(--saiket-dark); }
+
+input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1.5px solid #d1d5db;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    outline: none;
+    border-color: var(--saiket-primary);
+    box-shadow: 0 0 0 3px rgba(0, 163, 224, 0.1);
+}
+
+button {
+    width: 100%;
+    padding: 1rem;
+    background-color: var(--saiket-dark);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 1rem;
+}
+
+button:hover {
+    background-color: var(--saiket-primary);
+    transform: translateY(-2px);
+}
+
+.result-box {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background-color: #ecfeff;
+    border-radius: 15px;
+    text-align: center;
+    border: 1px dashed var(--saiket-primary);
+}
+
+.result-box.hidden { display: none; }
+.result-box h3 { font-size: 0.8rem; color: var(--saiket-primary); text-transform: uppercase; margin: 0; }
+.amount { font-size: 2rem; font-weight: 800; color: var(--saiket-dark); margin: 0.5rem 0; }
+.footer-info { font-size: 0.7rem; color: #9ca3af; }
